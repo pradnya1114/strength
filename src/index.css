@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-navy: #0a0e1a;
+  --color-cyber-blue: #00f2ff;
+  --color-neon-blue: #00a2ff;
+  --color-deep-cyan: #004d61;
+}
+
+@layer base {
+  body {
+    @apply bg-navy text-white font-sans overflow-hidden bg-cover bg-center bg-no-repeat;
+    background-image: 
+      url('./bg.png'),
+      radial-gradient(circle at 50% 50%, rgba(0, 162, 255, 0.05) 0%, transparent 70%),
+      radial-gradient(circle at 0% 0%, rgba(0, 242, 255, 0.03) 0%, transparent 50%);
+  }
+}
+
+.logo-container {
+  @apply absolute top-8 left-8 z-50 flex items-center gap-3;
+}
+
+.glass-morphism {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+}
+
+.neon-glow {
+  text-shadow: 0 0 10px rgba(0, 242, 255, 0.5), 0 0 20px rgba(0, 242, 255, 0.3);
+}
+
+.neon-border {
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+}
+
+.waveform-container {
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+

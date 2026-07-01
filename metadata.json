@@ -1,0 +1,6 @@
+{
+  "name": "AI Strength Finder",
+  "description": "An interactive AI-powered punch detection game using computer vision to measure strike force and speed.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
